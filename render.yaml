@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: mallikarjuna-atlas-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DATABASE
+        value: mallikarjuna
+      - key: JWT_SECRET
+        generateValue: true
+      - key: INITIAL_OWNER_USERNAME
+        sync: false
+      - key: INITIAL_OWNER_PASSWORD
+        sync: false

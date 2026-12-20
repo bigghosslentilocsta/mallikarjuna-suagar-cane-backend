@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Mallikarjuna</string>
+    <string name="business_full_name">Mallikarjuna Sugarcane Suppliers</string>
+    <string name="business_tagline">Wholesale Ledger &amp; Supply Console</string>
+    <string name="cd_brand_logo">Mallikarjuna Sugarcane Suppliers logo</string>
+    <string name="cd_login_banner">Sugarcane field at sunrise</string>
+    <string name="cd_open_drawer">Open navigation menu</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_add_client">Add client</string>
+    <string name="cd_add_transaction">Add transaction</string>
+    <string name="cd_add_expenditure">Add expenditure</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_settle_payment">Settle payment</string>
+    <string name="cd_refresh">Refresh data</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_dismiss_error">Dismiss banner</string>
+    <string name="cd_empty_state">Empty ledger illustration</string>
+    <string name="cd_sign_out">Sign out</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_clients">Clients</string>
+    <string name="nav_payments">Payments</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_settings">Settings</string>
+</resources>

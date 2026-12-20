@@ -1,0 +1,6 @@
+{
+  "name": "Mallikarjuna",
+  "description": "Admin-only sugarcane wholesale ledger, client directory, dual payments tracker, truck expenditure log, and audit history for Mallikarjuna Sugarcane Suppliers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
